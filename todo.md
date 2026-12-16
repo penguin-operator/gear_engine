@@ -1,0 +1,27 @@
+- [ ] nodetree (godot-like)
+- [ ] signals
+- [ ] resources
+- [ ] general-purpose gpu programming api
+- [ ] core system api-s
+	- [ ] graphics
+		- [ ] 2d
+		- [ ] 3d
+	- [ ] input system
+	- [ ] ui using graphics and input systems
+	- [ ] audio
+		- [ ] output
+		- [ ] input
+- [ ] modular gui editors (each editor can be run separately from each other and
+	integrate others into it itself)
+	- [ ] texture editor (pixel graphics)
+	- [ ] sprite editor (vector graphics)
+	- [ ] 3d model editor
+	- [ ] sound & music editor
+	- [ ] level editor
+	- [ ] ai integration across all editors
+		- [ ] mcp server
+			- [ ] can be run as separate util with tui controls and overridable config
+		- [ ] integrated agent harness 
+			- [ ] openai api support
+			- [ ] anthropic api support
+			- [ ] ollama api support
