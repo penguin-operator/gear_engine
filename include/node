@@ -7,10 +7,9 @@ using std::vector;
 namespace gear {
 	struct node {
 	private:
-		static vector<node> entities;
 		vector<node*> children;
 		node* parent;
-		bool had_parents = false;
+		bool had_parents;
 	public:
 		const char* name;
 		node(const char* name);
@@ -23,6 +22,6 @@ namespace gear {
 		virtual void init();
 		virtual void loop(double delta);
 		virtual void fixed_loop(double delta);
-		bool operator==(node other);
+		bool operator==(node& other);
 	};
 }

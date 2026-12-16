@@ -1,5 +1,5 @@
-- [ ] nodetree (godot-like)
-- [ ] signals
+- [x] nodetree (godot-like)
+- [x] signals
 - [ ] resources
 - [ ] general-purpose gpu programming api
 - [ ] core system api-s
