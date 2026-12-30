@@ -1,7 +1,8 @@
 - [x] nodetree (godot-like)
+	- [ ] `init`, `loop`, `step`, `exit` methods functionality
 - [x] signals
-- [ ] resources
-- [ ] general-purpose gpu programming api
+- [x] resources
+- [ ] general-purpose gpu programming api (native cuda)
 - [ ] core system api-s
 	- [ ] graphics
 		- [ ] 2d
@@ -25,3 +26,4 @@
 			- [ ] openai api support
 			- [ ] anthropic api support
 			- [ ] ollama api support
+- [ ] [docs](docs/)

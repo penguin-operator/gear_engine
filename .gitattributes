@@ -1,1 +1,2 @@
-include/** linguist-language=C++
+src/** linguist-language=C++
+src/**.cu linguist-language=Cuda

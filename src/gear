@@ -1,0 +1,14 @@
+#pragma once
+
+#ifdef __CUDACC__
+
+#include "gpu.cu"
+
+#else
+
+#include "node.cpp"
+#include "signal.cpp"
+#include "resource.cpp"
+#include "gpu.cpp"
+
+#endif

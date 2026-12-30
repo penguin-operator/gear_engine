@@ -13,9 +13,12 @@
 - no empty lines within function and type bodies
 - no `using namespace`, import objects from namespaces explicitly
 - no `.h` suffix for [headers](include/), only raw names, like standard
-	library headers
+	library headers lack `.h` suffix but are c++ headers
 - `snake_case` for everything, `SCREAM_CASE` only for constants
 - no classes, only `struct`s, `enum`s & `union`s
 - point out private and public properties & methods explicitly
+
+## testing
+- `make` and check for compiler errors
 
 [todo]: todo.md

@@ -1,16 +1,22 @@
-#include <signal>
+#include <functional>
+#include <vector>
 
-using gear::signal;
+using std::vector;
+using std::function;
 
-template<typename... Args>
-void signal<Args...>::remove(function<void(Args...)> func) {
-	auto position = this->end();
-	if ((position = find(this->begin(), this->end(), func)) != this->end())
-		this->erase(position);
-}
+namespace gear {
+	template<typename... Args> struct signal : vector<function<void(Args...)>> {
+	public:
+		signal() : vector<function<void(Args...)>>{} {}
 
-template<typename... Args>
-void signal<Args...>::operator()(Args... args) {
-	for (auto& callback : this)
-		callback(args...);
+		void remove(function<void(Args...)> func)  {
+			auto position = this->end();
+			if ((position = find(this->begin(), this->end(), func)) != this->end())
+				this->erase(position);
+		}
+		void operator()(Args... args) {
+			for (const auto& callback : *this)
+				callback(args...);
+		}
+	};
 }
